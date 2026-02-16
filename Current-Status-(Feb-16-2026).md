@@ -1,4 +1,4 @@
-Added functionality to read in recipes from a JSON file and convert to lists of Dishes and Ingredients
+Added functionality to read in recipes from a JSON file and convert to lists of Dishes and Ingredients. This is a sample of how the JSON parsing classes are filled during runtime. They are formatted to match the data defined in the JSON and provide the data needed to create Dish and Ingredient objects.
 <img width="487" height="375" alt="Screen Shot 2026-02-16 at 10 19 56 PM" src="https://github.com/user-attachments/assets/761b905d-a441-436d-8f9d-e6dbeda28394" />
 
 The main method calls the json parser and receives a list of objects that contains as a list of Dishes and a list of Ingredients. This is done so I can eventually replace the hard-coded values in the main() method.
